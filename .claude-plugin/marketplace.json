@@ -1,0 +1,15 @@
+{
+  "name": "ericforte-skills",
+  "description": "Eric Forte's Claude Code skills. Reasoning and audit skills for process design, automation, and content work.",
+  "owner": {
+    "name": "Eric Forte",
+    "url": "https://www.ericforte.com"
+  },
+  "plugins": [
+    {
+      "name": "five-step-algorithm",
+      "source": "./",
+      "description": "Use when designing, auditing, or optimizing a process, automation, workflow, AI agent, or system before automating or adding to it. Use when deciding whether to automate a task or build an AI agent. Use when a user has tried several fixes for the same automation (n8n, Make.com, Zapier) and the problem persists. Not for writing, factual lookups, or one-off code snippets."
+    }
+  ]
+}
